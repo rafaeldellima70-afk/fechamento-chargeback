@@ -1,0 +1,20 @@
+{
+  "_comentario": "Parâmetros FICTÍCIOS. Regras de negócio ficam fora do código para mudar sem mexer em Python.",
+  "status_reclassifica": {
+    "95": "Cancelado",
+    "96": "Em devolução",
+    "98": "Devolvido",
+    "70": "Falha na entrega",
+    "80": "Extraviado",
+    "42": "Barrado no centro de distribuição"
+  },
+  "lancamento": {
+    "empresa": "1000",
+    "conta_debito": "6900000000",
+    "centro_custo": "70000001",
+    "chave_debito": "40",
+    "chave_credito": "19",
+    "texto": "PROV CHARGEBACK"
+  },
+  "tolerancia_centavos": 0
+}
